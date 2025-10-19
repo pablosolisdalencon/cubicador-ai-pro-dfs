@@ -1,0 +1,11 @@
+{
+  "name": "ai-cubicador-pro-v2",
+  "version": "1.0.0",
+  "description": "A web and mobile application for material and cost estimation in the construction sector.",
+  "scripts": {
+    "dev": "concurrently \"npm start --prefix client\" \"npm start --prefix server\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
